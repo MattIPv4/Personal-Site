@@ -16,7 +16,7 @@
  *   <https://github.com/MattIPv4/Personal-Site/blob/master/LICENSE.md> or <http://www.gnu.org/licenses/>.
  */
 
-const data = require('../data/toasts.yaml');
+import data from '../data/toasts.yaml';
 
 let hasScrolled = false;
 

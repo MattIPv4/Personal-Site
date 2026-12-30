@@ -16,14 +16,14 @@
  *   <https://github.com/MattIPv4/Personal-Site/blob/master/LICENSE.md> or <http://www.gnu.org/licenses/>.
  */
 
-const path = require('node:path');
-const httpServer = require('http-server');
-const puppeteer = require('puppeteer');
+import { join } from 'node:path';
+import httpServer from 'http-server';
+import puppeteer from 'puppeteer';
 
 const run = async () => {
     // Start the server up
     const server = httpServer.createServer({
-        root: path.join(__dirname, 'build')
+        root: join(import.meta.dirname, 'build')
     });
     await new Promise(resolve => server.listen(resolve));
     const address = server.server.address();
@@ -48,7 +48,7 @@ const run = async () => {
     // Export the PDF and exit
     await page.pdf({
         format: 'A4',
-        path: path.join(__dirname, 'build', 'print.pdf'),
+        path: join(import.meta.dirname, 'build', 'print.pdf'),
         displayHeaderFooter: true,
         headerTemplate: '<span></span>',
         footerTemplate: '<a href="https://mattcowley.co.uk" style="display: inline-block; color: #111; font-size: 8px; font-weight: 400; font-family: \'Courier New\', monospace; text-align: center; text-decoration: none; margin: 0 auto;">mattcowley.co.uk</a>'

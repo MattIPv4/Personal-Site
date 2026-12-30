@@ -16,13 +16,13 @@
  *   <https://github.com/MattIPv4/Personal-Site/blob/master/LICENSE.md> or <http://www.gnu.org/licenses/>.
  */
 
-const path = require('path');
-const { existsSync, mkdirSync, readdirSync  } = require('fs');
-const sharp = require('sharp');
+import { join } from 'node:path';
+import { existsSync, mkdirSync, readdirSync } from 'node:fs';
+import sharp from 'sharp';
 
 const sharpResize = async (base, image) => {
     // Resize without padding
-    const { data, info } = await sharp(path.join(base, image))
+    const { data, info } = await sharp(join(base, image))
         .resize(284, 160, { fit: 'inside' })
         .toBuffer({ resolveWithObject: true });
 
@@ -38,16 +38,16 @@ const sharpResize = async (base, image) => {
 };
 
 const sharpSave = (sharp, dir, image, type) => sharp.toFile(
-    path.join(dir, image.split('.').slice(0, -1).join('.') + '.' + type)
+    join(dir, image.split('.').slice(0, -1).join('.') + '.' + type)
 );
 
 const main = async () => {
     // Create output dir
-    const dir = path.join(__dirname, '..', 'build', 'projects') ;
+    const dir = join(import.meta.dirname, '..', 'build', 'projects');
     if (!existsSync(dir)) mkdirSync(dir);
 
     // Find images
-    const base = path.join(__dirname, 'projects');
+    const base = join(import.meta.dirname, 'projects');
     const images = readdirSync(base).filter(file => file.endsWith('.png') || file.endsWith('.jpg'));
 
     // Resize & compress images
