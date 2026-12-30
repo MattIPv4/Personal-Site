@@ -10,7 +10,7 @@ jobs:
 
     steps:
       - name: Checkout commit
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       - name: Install Node.js
         uses: actions/setup-node@v3
