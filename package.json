@@ -45,7 +45,7 @@
     "posthtml-expressions": "^2.0.0",
     "posthtml-extend": "^0.6.5",
     "posthtml-include": "^2.0.1",
-    "puppeteer": "^25.19.0",
+    "puppeteer": "^26.3.0",
     "sass": "^2.3.0",
     "sharp": "^0.35.6",
     "stylelint": "^18.3.0",
