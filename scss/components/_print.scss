@@ -82,7 +82,7 @@ $brand: #0069ff;
           margin: 0;
 
           > div {
-            border-top: 1px solid rgba(0, 0, 0, .2);
+            border-top: 1px solid rgb(0, 0, 0, .2);
             margin: 1em 0;
             width: 100%;
 
@@ -115,7 +115,7 @@ $brand: #0069ff;
         }
 
         .contact {
-          border-top: 1px solid rgba(0, 0, 0, .2);
+          border-top: 1px solid rgb(0, 0, 0, .2);
           margin: 1em 0 0;
           padding: 1em 0 0;
 
@@ -151,7 +151,7 @@ $brand: #0069ff;
               display: inline-block;
 
               &::before {
-                border-top: 1px solid rgba(0, 0, 0, .2);
+                border-top: 1px solid rgb(0, 0, 0, .2);
                 content: "";
                 display: block;
                 height: 1px;
@@ -225,7 +225,7 @@ $brand: #0069ff;
             position: relative;
 
             &::before {
-              background: rgba(0, 0, 0, .2);
+              background: rgb(0, 0, 0, .2);
               content: "";
               display: block;
               height: 1px;

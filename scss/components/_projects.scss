@@ -31,7 +31,7 @@
 
       &:hover,
       &:focus {
-        background: rgba(255, 255, 255, .05);
+        background: rgb(255, 255, 255, .05);
       }
 
       @media only screen and (max-width: 768px) {
@@ -75,7 +75,7 @@
           margin: .5em 0;
 
           .project-tag {
-            background: rgba(255, 255, 255, .25);
+            background: rgb(255, 255, 255, .25);
             border-radius: .25em;
             margin: .5em;
             padding: .5em 1em;
@@ -83,7 +83,7 @@
         }
 
         .project-details {
-          border-left: 2px solid rgba(255, 255, 255, .25);
+          border-left: 2px solid rgb(255, 255, 255, .25);
           margin: .5em 0 1em;
           padding: 0 0 0 1em;
 
